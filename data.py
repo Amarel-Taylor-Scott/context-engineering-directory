@@ -1,13 +1,13 @@
-"""Context Engineering Directory — curated registry.
+"""Context Engineering Directory - curated registry.
 
 A catalog of tools for **building, measuring, and optimizing the context you feed
-an LLM** — token counting/tokenization, turning repos & files into context,
+an LLM** - token counting/tokenization, turning repos & files into context,
 constructing/composing prompts within a budget, and compressing context.
 
-This is the *context-engineering* catalog (what goes into the window) — distinct
+This is the *context-engineering* catalog (what goes into the window) - distinct
 from prompt evaluation / observability, RAG frameworks, and fine-tuning. Each
 entry records: name, org, category, whether it is open source, its license, a
-short note, and a GitHub link. Curated for accuracy — uncertain licenses/URLs
+short note, and a canonical link. Curated for accuracy - uncertain licenses/URLs
 are omitted.
 """
 
@@ -46,7 +46,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, open-source context-engineering tools (links only).
+# Registry - curated context-engineering tools and platforms (links only).
 # Licenses verified to best effort; uncertain ones omitted.
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
@@ -95,6 +95,14 @@ TOOLS: list[Tool] = [
          "https://github.com/anysphere/priompt", True, "MIT",
          note="Priority-based prompt/context construction (JSX-like token budgets).",
          tags=("priority", "budget")),
+    Tool("org-brain-generator", "Teleion Labs", Category.prompt_construction,
+         "https://github.com/Amarel-Taylor-Scott/org-brain-generator", True, "MIT",
+         note="Pure-stdlib composable Analog 0-100 Epistemic Org Brain and Context Pack generator with 37+ CLI subcommands, bidirectional Markdown/Obsidian vault sync, and STDIO + HTTP /mcp/v1 MCP server.",
+         tags=("org-brain", "context-packs", "epistemic", "obsidian", "mcp")),
+    Tool("Teleion Labs Analog Org Brain & Policy Contradiction Shield", "Teleion Labs", Category.prompt_construction,
+         "https://teleionlabs.com", False, "Proprietary",
+         note="Hosted Analog 0-100 Epistemic Org Brain and Policy Contradiction Shield scoring Confidence, Signal Strength, and Contention across assembled context signals.",
+         tags=("hosted", "org-brain", "contradiction-shield", "epistemic", "context")),
 
     # --- Context & prompt compression ---
     Tool("LLMLingua", "Microsoft", Category.context_compression,

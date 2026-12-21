@@ -1,4 +1,4 @@
-"""LLM Context Engineering Directory — CLI.
+"""LLM Context Engineering Directory - CLI.
 
 Search, filter, and export a curated registry of context-engineering tools, and
 regenerate the README from it.
