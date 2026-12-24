@@ -1,0 +1,19 @@
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory", "to": "github:agentops-ai/tokencost", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory", "to": "github:anysphere/priompt", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory", "to": "github:cyclotruc/gitingest", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory", "to": "github:google/sentencepiece", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory", "to": "github:huggingface/tokenizers", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory", "to": "github:microsoft/llmlingua", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory", "to": "github:mufeedvh/code2prompt", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory", "to": "github:openai/tiktoken", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory", "to": "github:yamadashy/repomix", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/context-engineering-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/context-engineering-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/context-engineering-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory/README.md#related-open-core--hosted-ecosystem", "to": "github:Amarel-Taylor-Scott/context-engineering-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/context-engineering-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory/data.py", "to": "github:Amarel-Taylor-Scott/context-engineering-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory/main.py", "to": "github:Amarel-Taylor-Scott/context-engineering-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory/report.py", "to": "github:Amarel-Taylor-Scott/context-engineering-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/context-engineering-directory/tests", "to": "github:Amarel-Taylor-Scott/context-engineering-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
